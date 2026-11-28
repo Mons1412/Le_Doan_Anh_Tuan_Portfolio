@@ -89,3 +89,6 @@
 @media (prefers-reduced-motion: reduce) {
   #panel-degree .certificate-link { transition: none; }
 }
+
+/* HackerRank Software Engineer Intern certificate spacing v1 */
+#panel-degree .certificate-card + .certificate-card { margin-top: 22px; }
