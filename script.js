@@ -75,7 +75,7 @@
       const active = idx === i;
       tab.setAttribute('aria-selected', String(active));
       tab.tabIndex = active ? 0 : -1;
-      $(`#panel-${i}`).hidden = !active;
+      document.getElementById(tab.getAttribute('aria-controls')).hidden = !active;
     });
     if (focus) tabs[idx].focus();
   }

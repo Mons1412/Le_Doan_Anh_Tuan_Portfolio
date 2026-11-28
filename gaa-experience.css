@@ -32,3 +32,60 @@
   #panel-0 .gaa-role-points { padding: 0 13px 7px; }
   #panel-0 .gaa-project { grid-template-columns: 21px minmax(0, 1fr); padding: 14px 12px; gap: 10px; }
 }
+
+
+/* Education panel in the Experience section */
+#panel-degree .education-card {
+  background: var(--navy-light);
+  border: 1px solid rgba(136, 146, 176, .2);
+  border-radius: 8px;
+  padding: 24px;
+}
+#panel-degree .education-card h3 { margin-bottom: 10px; }
+#panel-degree .education-note { color: var(--slate-light); line-height: 1.8; font-size: 14px; margin: 0; }
+@media (max-width: 620px) {
+  #experience .experience-tabs { overflow-x: auto; }
+  #experience .experience-tab { flex-shrink: 0; white-space: nowrap; }
+}
+
+
+/* HackerRank SQL Intermediate certificate card v1 */
+#panel-degree .certificate-card {
+  max-width: 680px;
+  padding: clamp(16px, 3.2vw, 24px);
+}
+#panel-degree .certificate-earned {
+  margin: 8px 0 18px;
+  line-height: 1.7;
+}
+#panel-degree .certificate-link {
+  display: block;
+  overflow: hidden;
+  border: 1px solid rgba(136, 146, 176, .35);
+  border-radius: 8px;
+  background: #fff;
+  line-height: 0;
+  transition: border-color .2s, transform .2s;
+}
+#panel-degree .certificate-link:hover {
+  border-color: var(--mint);
+  transform: translateY(-2px);
+}
+#panel-degree .certificate-link:focus-visible {
+  outline: 2px solid var(--mint);
+  outline-offset: 4px;
+}
+#panel-degree .certificate-image {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+#panel-degree .certificate-hint {
+  color: var(--slate-light);
+  font-size: 12px;
+  line-height: 1.7;
+  margin: 15px 0 0;
+}
+@media (prefers-reduced-motion: reduce) {
+  #panel-degree .certificate-link { transition: none; }
+}
